@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madan S.V - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #121212;
+      color: #eee;
+    }
+
+    header {
+      background: #1f1f1f;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: #00adb5;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      gap: 15px;
+    }
+    nav ul li a {
+      color: #eee;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #00adb5;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2.section-title {
+      font-size: 1.5rem;
+      color: #00adb5;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #00adb5;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    #home {
+      text-align: center;
+      padding: 60px 20px;
+      background: #1c1c1c;
+    }
+    #home h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    #home p {
+      font-size: 1rem;
+      color: #bbb;
+    }
+
+    .education-item, .project-item {
+      background: #1f1f1f;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skills-grid div {
+      background: #00adb5;
+      padding: 8px 12px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      color: #fff;
+    }
+
+    #contact p, #contact a {
+      font-size: 0.9rem;
+      color: #eee;
+      text-decoration: none;
+    }
+    #contact a {
+      color: #00adb5;
+    }
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 8px;
+      font-size: 0.8rem;
+      background: #1f1f1f;
+      color: #bbb;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Madan S.V</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Hi, I'm Madan</h2>
+    <p>Full Stack Developer & UI Designer</p>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About</h2>
+    <p>I’m a Full Stack Developer and UI Designer creating efficient, modern, and user-friendly web solutions. Skilled in frontend and backend technologies, focused on delivering reliable applications.</p>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="education-item"><b>B.Tech (IT)</b> - DGCT (2022-2026) | CGPA: 8.22</div>
+    <div class="education-item"><b>HSC</b> - SSRM Hr. Sec. School (2022) | 70%</div>
+    <div class="education-item"><b>SSLC</b> - SSRM Hr. Sec. School (2020) | 81.6%</div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div>Java</div>
+      <div>React.js</div>
+      <div>Spring Boot</div>
+      <div>MySQL</div>
+      <div>Figma</div>
+      <div>Adobe Illustrator</div>
+      <div>Git & GitHub</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-item">
+      <b>Learning Management System</b><br>
+      Developed a secure LMS with authentication, grading, and result tracking.  
+      <i>Stack: React, Spring Boot, MySQL</i>
+    </div>
+    <div class="project-item">
+      <b>Food Delivery Website</b><br>
+      Scalable web app with menu filtering, order tracking, and admin management.  
+      <i>Stack: React (Vite, Router, Axios), Spring Boot, MySQL</i>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: <a href="mailto:madanvor1@gmail.com">madanvor1@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/madan-s-v?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/madan-s-v</a></p>
+  </section>
+
+  <footer>
+    © 2025 Madan S.V | Portfolio
+  </footer>
+</body>
+</html>
